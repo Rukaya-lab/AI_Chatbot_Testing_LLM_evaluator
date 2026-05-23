@@ -4,7 +4,7 @@ from evaluator import get_llm_response, evaluate
 st.set_page_config(page_title="LLM Response Evaluator")
 
 st.title("🧪 LLM Response Evaluator")
-st.write("Test AI responses using a simple QA rubric system (like RLHF evaluation).")
+st.write("Test AI responses using a simple QA rubric system (RLHF).")
 
 prompt = st.text_area("Enter a prompt", height=150)
 
